@@ -1,4 +1,3 @@
-import { Stack } from '@datastructures-js/stack';
 import { runClassMethods } from './utils/runClassMethods.ts';
 
 class FreqStack {
